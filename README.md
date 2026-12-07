@@ -1,5 +1,9 @@
 # RPi.SenseHat
 
+**Maintenance status:** This LTRData fork is actively maintained as a modern, cross-platform .NET library for IoT peripherals. Actual hardware access depends on the operating system, I²C backend and attached hardware.
+
+Development guidance: [AGENTS.md](AGENTS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md).
+
 C# libraries for the Raspberry Pi Sense HAT's LED matrix, joystick and sensors.
 
 This is the LTRData fork of [Emmellsoft's RPi.SenseHat](https://github.com/emmellsoft/RPi.SenseHat). The main libraries now target .NET 8, 9 and 10 and access hardware through `System.Device.I2c` from `System.Device.Gpio`. The original Windows IoT/UWP demo and development utilities remain in the repository.
